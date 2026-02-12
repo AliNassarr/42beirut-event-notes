@@ -1,0 +1,11 @@
+[project]
+name = "event-notes"
+version = "0.1.0"
+description = "Offline event transcription + safe summary generator"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.black]
+line-length = 100
